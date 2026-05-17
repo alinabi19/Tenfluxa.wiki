@@ -43,7 +43,7 @@ The project simulates a real-world enterprise service operations platform where 
 # Engineering Documentation
 
 ## Core Architecture
-- [[Architecture-Overview]]
+- [[Architecture‐Overview]]
 - [[Domain-Modeling]]
 - [[Engineering-Decisions]]
 
