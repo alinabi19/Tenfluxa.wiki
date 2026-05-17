@@ -44,26 +44,26 @@ The project simulates a real-world enterprise service operations platform where 
 
 ## Core Architecture
 - [[Architecture‐Overview]]
-- [[Domain-Modeling]]
-- [[Engineering-Decisions]]
+- [[Domain‐Modeling]]
+- [[Engineering‐Decisions]]
 
 ## Business Logic
-- [[Assignment-Engine]]
-- [[Multi-Tenancy]]
+- [[Assignment‐Engine]]
+- [[Multi‐Tenancy]]
 
 ## Advanced Backend Features
-- [[Event-Driven-Architecture]]
-- [[Background-Processing]]
-- [[Real-Time-Communication]]
-- [[Authentication-and-Security]]
+- [[Event‐Driven‐Architecture]]
+- [[Background‐Processing]]
+- [[Real‐Time‐Communication]]
+- [[Authentication‐and‐Security]]
 
 ## Infrastructure
-- [[Database-Design]]
-- [[Docker-and-Deployment]]
-- [[CI-CD-Pipeline]]
+- [[Database‐Design]]
+- [[Docker‐and‐Deployment]]
+- [[CI‐CD‐Pipeline]]
 
 ## APIs
-- [[API-Reference]]
+- [[API‐Reference]]
 
 ---
 
